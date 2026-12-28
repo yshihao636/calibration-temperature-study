@@ -1,0 +1,5 @@
+{
+  "experiment": "temperature_scaling_calibration",
+  "num_bins": 5,
+  "temperature_grid": [1.0, 1.5, 2.0, 2.5]
+}
